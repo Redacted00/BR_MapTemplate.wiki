@@ -6,7 +6,6 @@
 ### Setup
 
 1. Run "BrickRigs.uproject"
-2. In "Missing BrickRigs Modules" window press "Yes" and wait
 Done!
 
 ### How to rename map and put your icon?
