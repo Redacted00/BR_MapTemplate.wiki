@@ -10,3 +10,6 @@
 
 * [Unreal Engine](https://github.com/Redacted00/BR_MapTemplate/wiki/Install-Unreal-Engine)
 
+**Classes**
+
+* [Level Info](https://github.com/Redacted00/BR_MapTemplate/wiki/Level-Info)
