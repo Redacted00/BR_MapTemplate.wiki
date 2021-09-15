@@ -11,8 +11,8 @@ Done!
 
 ### How to rename map and put your icon?
 1. In content browser (in editor) go to BrickRigs > Levels > (MapName) (You can rename folder in "Levels")
-2. In folder you can rename map (Remember! Don't remove "SB_" in name at the map) and rename [Level Info](). For example: LI_MyMap
-3. Open [Level Info]() (LI_MapName) 
+2. In folder you can rename map (Remember! Don't remove "SB_" in name at the map) and rename [Level Info](https://github.com/Redacted00/BR_MapTemplate/wiki/Level-Info). For example: LI_MyMap
+3. Open [Level Info](https://github.com/Redacted00/BR_MapTemplate/wiki/Level-Info) (LI_MapName) 
 4. Edit "Display Name" and "Display Icon"
 
 ### Cook content and pak
