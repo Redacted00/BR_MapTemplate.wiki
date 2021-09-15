@@ -13,3 +13,7 @@
 **Classes**
 
 * [Level Info](https://github.com/Redacted00/BR_MapTemplate/wiki/Level-Info)
+
+* [World Setup Actor](https://github.com/Redacted00/BR_MapTemplate/wiki/World-Setup-Actor)
+
+* [Brick World Settings]()
