@@ -16,4 +16,4 @@
 
 * [World Setup Actor](https://github.com/Redacted00/BR_MapTemplate/wiki/World-Setup-Actor)
 
-* [Brick World Settings]()
+* [Brick World Settings](https://github.com/Redacted00/BR_MapTemplate/wiki/Brick-World-Setting)
